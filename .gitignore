@@ -1,0 +1,16 @@
+# Foundry build and test output
+cache/
+out/
+broadcast/
+coverage/
+lcov.info
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
